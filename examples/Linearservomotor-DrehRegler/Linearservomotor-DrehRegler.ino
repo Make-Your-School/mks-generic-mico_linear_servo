@@ -1,5 +1,6 @@
 // Beispiel um die Position eines Servos mit einem Dreh-Regler einzustellen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-mico_linear_servo
 
 #include <Servo.h>
 

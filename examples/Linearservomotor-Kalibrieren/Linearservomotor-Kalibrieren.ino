@@ -1,5 +1,6 @@
 // Beispiel um herauszufinden, wie weit sich der Servo bewegen kann.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-mico_linear_servo
 
 #include <Servo.h>
 
