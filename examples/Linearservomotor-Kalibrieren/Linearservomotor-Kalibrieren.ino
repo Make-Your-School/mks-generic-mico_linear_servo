@@ -27,7 +27,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Servo_Kalibrieren.ino");
+    Serial.println("Linearservomotor-Kalibrieren.ino");
     Serial.println("Tasten: - kürzer, + länger, a nahe ans untere Ende, e nahe ans obere Ende");
 
     // verknüpfe meinServo mit dem Pin und erlaube den ganzen Bereich

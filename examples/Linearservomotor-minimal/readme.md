@@ -10,4 +10,4 @@ Der Servo fährt nacheinander verschiedene Positionen an.
 - danach passiert nichts mehr, bis du den Arduino neu startest, z.B. mit der Reset-Taste
 
 Brummt der Servo an einem Ende, dann drückt er gegen den Anschlag. Ermittle mit dem Beispiel
-`Servo_Kalibrieren` die passenden Werte für `pulsMin` und `pulsMax`.
+`Linearservomotor-Kalibrieren` die passenden Werte für `pulsMin` und `pulsMax`.
